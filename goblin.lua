@@ -6,7 +6,7 @@ local goblinConfig = {
   lookType = 58,
   groupId = "goblins",
 
-  speed = 300,
+  speed = 400,
   healthFactor = 1,
   weakFromPower = 680,
 
